@@ -1,4 +1,4 @@
-# Hi, I'm cfrench-sec
+# Hi, I'm Cameron French
 
 Hands-on **cybersecurity & blue-team** learner building practical labs in detection engineering, endpoint visibility, active defense, and container hardening.
 
